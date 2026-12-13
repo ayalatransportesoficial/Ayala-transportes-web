@@ -97,3 +97,14 @@ body{padding-bottom:calc(88px + env(safe-area-inset-bottom));background:#102444}
 @media(max-width:355px){.ay-social-topbar > .container{padding-inline:7px;gap:5px}.ay-social-topbar .ay-social-link{font-size:10px;padding-inline:6px;gap:4px}.ay-social-topbar .ay-social-link svg{width:14px;height:14px}}
 /* Una sola cotización fija, siempre por encima del contenido y del encabezado. */
 .ay-quote-float{z-index:110}
+
+
+/* WhatsApp floating quote button */
+.ay-quote-float{position:fixed;right:max(18px,env(safe-area-inset-right));bottom:calc(18px + env(safe-area-inset-bottom));z-index:120;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:11px 18px 11px 12px;border:1px solid rgba(19,45,93,.15);border-radius:999px;background:#fff;color:#17356a;font-family:'Manrope',system-ui,sans-serif;font-size:15px;font-weight:800;line-height:1.2;box-shadow:0 14px 34px rgba(16,39,83,.22);text-decoration:none;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.ay-quote-float:hover{background:#f7fbff;text-decoration:none;transform:translateY(-1px);box-shadow:0 16px 36px rgba(16,39,83,.26)}
+.ay-quote-float:focus-visible{outline:3px solid #8babea;outline-offset:3px}
+.ay-quote-float .ay-wa-icon{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;flex:0 0 34px;border-radius:50%;background:#25d366;color:#fff;box-shadow:0 8px 18px rgba(37,211,102,.3)}
+.ay-quote-float .ay-wa-icon svg{display:block;width:18px;height:18px;fill:currentColor}
+.ay-quote-float .ay-quote-label{display:inline-block;white-space:nowrap}
+@media(max-width:620px){.ay-quote-float{right:max(14px,env(safe-area-inset-right));bottom:calc(14px + env(safe-area-inset-bottom));padding:10px 15px 10px 11px;min-height:52px;gap:10px}.ay-quote-float .ay-wa-icon{width:30px;height:30px;flex-basis:30px}.ay-quote-float .ay-wa-icon svg{width:16px;height:16px}.ay-quote-float .ay-quote-label{font-size:14px}body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}}
+
