@@ -106,4 +106,25 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ayalatransportes.cl/pt/transfer-cruceros-valparaiso/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ayalatransportes.cl/transfer-cruceros-valparaiso/" />
   </url>
+  <url>
+    <loc>https://ayalatransportes.cl/cotizar/</loc>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://ayalatransportes.cl/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayalatransportes.cl/en/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ayalatransportes.cl/pt/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ayalatransportes.cl/cotizar/" />
+  </url>
+  <url>
+    <loc>https://ayalatransportes.cl/en/cotizar/</loc>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://ayalatransportes.cl/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayalatransportes.cl/en/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ayalatransportes.cl/pt/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ayalatransportes.cl/cotizar/" />
+  </url>
+  <url>
+    <loc>https://ayalatransportes.cl/pt/cotizar/</loc>
+    <xhtml:link rel="alternate" hreflang="es-CL" href="https://ayalatransportes.cl/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://ayalatransportes.cl/en/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://ayalatransportes.cl/pt/cotizar/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ayalatransportes.cl/cotizar/" />
+  </url>
 </urlset>
