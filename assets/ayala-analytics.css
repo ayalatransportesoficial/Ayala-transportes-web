@@ -1,0 +1,13 @@
+/* Ayala Transportes: aviso mínimo, no modal y no obligatorio. */
+.ay-analytics-consent[hidden]{display:none!important}
+.ay-analytics-consent{position:relative;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding:14px max(16px,calc((100% - 1124px)/2));background:#f0f4fa;color:#172c50;border-bottom:1px solid #ccd7e8;font:14px/1.45 system-ui,sans-serif;scroll-margin-top:90px}
+.ay-analytics-content{flex:1 1 470px;min-width:0}
+.ay-analytics-content h2{font:700 15px/1.35 system-ui,sans-serif;color:#172c50;margin:0 0 4px;letter-spacing:normal}
+.ay-analytics-content p{font:14px/1.45 system-ui,sans-serif;margin:0;color:#27384f}
+.ay-analytics-content a{color:#163a74;text-decoration:underline;text-underline-offset:2px}
+.ay-analytics-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.ay-analytics-actions button,.ay-analytics-settings button{appearance:none;cursor:pointer;color:#172c50;background:#fff;border:1px solid #6683ad;border-radius:8px;font:600 14px/1.25 system-ui,sans-serif;padding:10px 14px;min-height:44px;text-align:center;letter-spacing:normal}
+.ay-analytics-actions button:focus-visible,.ay-analytics-content a:focus-visible,.ay-analytics-settings button:focus-visible{outline:3px solid #2359a1;outline-offset:3px}
+.ay-analytics-settings{display:flex;justify-content:center;background:#eef2f8;padding:8px 12px}
+.ay-analytics-settings button{background:transparent;border:0;text-decoration:underline;text-underline-offset:2px;min-height:44px;padding:8px 12px}
+@media(max-width:760px){.ay-analytics-consent{padding:12px 16px}.ay-analytics-actions{width:100%}.ay-analytics-actions button{flex:1}.ay-analytics-settings{padding-bottom:84px}}
