@@ -7,19 +7,19 @@
   const lang = (document.documentElement.lang || "es").toLowerCase().split("-")[0];
   const copy = ({
     es: {
-      title: "Cookies de análisis opcionales",
-      description: "Con tu permiso, usamos Google Analytics para conocer las visitas y mejorar nuestros servicios. Puedes rechazarlo sin afectar tu reserva.",
-      learn: "Privacidad de Google", yes: "Aceptar análisis", no: "Rechazar", prefs: "Preferencias de análisis"
+      title: "Cookies de análisis",
+      description: "Usamos cookies opcionales de Google Analytics para conocer cómo se utiliza nuestro sitio y mejorarlo.",
+      learn: "Más información", policyLabel: "Privacidad de Google", yes: "Aceptar", no: "Rechazar", prefs: "Preferencias de análisis"
     },
     en: {
-      title: "Optional analytics cookies",
-      description: "With your permission, we use Google Analytics to understand visits and improve our services. You can decline without affecting your booking.",
-      learn: "Google privacy", yes: "Accept analytics", no: "Decline", prefs: "Analytics preferences"
+      title: "Analytics cookies",
+      description: "We use optional Google Analytics cookies to understand how our website is used and improve it.",
+      learn: "Learn more", policyLabel: "Google privacy", yes: "Accept", no: "Decline", prefs: "Analytics preferences"
     },
     pt: {
-      title: "Cookies de análise opcionais",
-      description: "Com a sua permissão, usamos o Google Analytics para entender as visitas e melhorar nossos serviços. Você pode recusar sem afetar sua reserva.",
-      learn: "Privacidade do Google", yes: "Aceitar análise", no: "Recusar", prefs: "Preferências de análise"
+      title: "Cookies de análise",
+      description: "Usamos cookies opcionais do Google Analytics para entender como nosso site é utilizado e melhorá-lo.",
+      learn: "Saiba mais", policyLabel: "Privacidade do Google", yes: "Aceitar", no: "Recusar", prefs: "Preferências de análise"
     }
   })[lang] || null;
   if (!copy) return;
@@ -135,18 +135,19 @@
   title.id = "ay-analytics-title";
   title.textContent = copy.title;
   const message = document.createElement("p");
-  message.textContent = copy.description + " ";
+  message.textContent = copy.description;
   const policy = document.createElement("a");
   policy.href = "https://policies.google.com/privacy";
   policy.target = "_blank";
   policy.rel = "noopener noreferrer";
   policy.textContent = copy.learn;
-  message.append(policy);
+  policy.className = "ay-analytics-policy";
+  policy.setAttribute("aria-label", copy.learn + " — " + copy.policyLabel);
   content.append(title, message);
   const actions = document.createElement("div");
   actions.className = "ay-analytics-actions";
   const yes = document.createElement("button"), no = document.createElement("button");
-  for (const [btn, label, choice] of [[no, copy.no, "no"], [yes, copy.yes, "yes"]]) {
+  for (const [btn, label, choice] of [[yes, copy.yes, "yes"], [no, copy.no, "no"]]) {
     btn.type = "button";
     btn.textContent = label;
     btn.addEventListener("click", () => {
@@ -157,7 +158,7 @@
     });
     actions.append(btn);
   }
-  panel.append(content, actions);
+  panel.append(content, actions, policy);
   document.body.prepend(panel);
   const settings = document.createElement("div");
   settings.className = "ay-analytics-settings";
@@ -167,7 +168,6 @@
   prefs.setAttribute("aria-controls", panel.id);
   prefs.addEventListener("click", () => {
     panel.hidden = false;
-    panel.scrollIntoView({block:"start"});
     no.focus({preventScroll:true});
   });
   settings.append(prefs);
